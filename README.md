@@ -34,13 +34,13 @@ Router support is the main thing we want help with: see [Adding a router](CONTRI
 
 ## Install
 
-### Download (easiest)
+### Download for macOS
 
-Get the latest **Fivebars-macOS.zip** or **Fivebars-Windows.zip** from [Releases](../../releases), unzip it, and open Fivebars. The dashboard opens in its own window.
+Get **Fivebars-macOS.zip** from [Releases](../../releases/latest), unzip it, and open Fivebars. The dashboard opens in its own window. The app is built for Intel Macs, and Apple silicon Macs run it through Rosetta.
 
-The builds aren't code-signed yet, so the first launch shows a warning:
-- **macOS:** right-click **Fivebars.app** → **Open** → **Open**.
-- **Windows:** in the SmartScreen prompt, click **More info** → **Run anyway**.
+The app isn't notarised by Apple yet, so macOS blocks the first launch. Open **System Settings → Privacy & Security**, scroll down to the message about Fivebars, and click **Open Anyway**. On older macOS versions, right-click **Fivebars.app** and choose **Open**.
+
+There is no Windows download yet. On Windows, run Fivebars from source.
 
 ### Run from source
 
